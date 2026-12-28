@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Tp2\\x64\\Debug\\date.h.ifc.dt.obj",
+            "outputs": [
+                "Tp2\\x64\\Debug\\date.h.ifc.dt.module.json",
+                "Tp2\\x64\\Debug\\date.h.ifc.dt.d.json",
+                "Tp2\\x64\\Debug\\Tp2.pch"
+            ],
+            "requires": []
+        }
+    ]
+}

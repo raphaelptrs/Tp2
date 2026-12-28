@@ -1,0 +1,7 @@
+﻿  
+  Microsoft (R) Program Maintenance Utility Version 14.52.37032.0
+  Copyright (C) Microsoft Corporation. Tous droits r�serv�s.
+  
+  	cl /nologo /EHsc /std:c++17 /W3 /Zi /c Hotel.cpp
+  Hotel.cpp
+  	cl /nologo /EHsc /std:c++17 /W3 /Zi /Fe:Tp2.exe main.obj Date.obj Client.obj Room.obj Hotel.obj
