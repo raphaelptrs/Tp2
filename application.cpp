@@ -55,6 +55,9 @@ int main() {
 		std::cout << "New client added: " << clients.back() << std::endl;
 		clients.push_back(clients.back());
 	}
+
+
+
 	//DATE ET NBR DE NUITS:RESERVATION
 	int year, month, day, nights;
 
@@ -76,7 +79,6 @@ int main() {
 		std::cin.clear();
 		std::cin.ignore(1000, '\n');
 	}
-
 	Date date(year, month, day);
 
 
