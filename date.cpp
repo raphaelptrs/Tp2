@@ -8,7 +8,6 @@ Date::Date(int year, int month, int day) :year_(year), month_(month), day_(day) 
         throw std::invalid_argument("Invalid date: "
             + std::to_string(month) + "/"
             + std::to_string(day));
-
     }
 }
 
@@ -31,5 +30,17 @@ bool Date::isDate(int month, int day) {
 std::ostream& operator<<(std::ostream& os, const Date& d) {
     os << d.getDay() << "/" << d.getMonth() << "/" << d.getYear();
     return os;
-
+}
+std::istream& operator>>(std::istream& is, Date& date) {
+	int year, month, day;
+	is >> year >> month >> day;
+	if (!date.isDate(month, day)) {
+		throw std::invalid_argument("Invalid date: "
+			+ std::to_string(month) + "/"
+			+ std::to_string(day));
+	}
+	date.year_ = year;
+	date.month_ = month;
+	date.day_ = day;
+	return is;
 }

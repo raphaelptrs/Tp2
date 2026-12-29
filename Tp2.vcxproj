@@ -114,13 +114,16 @@
     <ClInclude Include="Client.h" />
     <ClInclude Include="date.h" />
     <ClInclude Include="Hotel.h" />
+    <ClInclude Include="Reservation.h" />
     <ClInclude Include="room.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="application.cpp" />
     <ClCompile Include="Client.cpp" />
     <ClCompile Include="date.cpp" />
     <ClCompile Include="Hotel.cpp" />
     <ClCompile Include="main.cpp" />
+    <ClCompile Include="Reservation.cpp" />
     <ClCompile Include="room.cpp" />
   </ItemGroup>
   <ItemGroup>

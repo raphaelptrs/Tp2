@@ -10,7 +10,7 @@ private:
 	std::string city_;
 	std::deque<Room> rooms_;
 public:
-	Hotel(std::string id, std::string name, std::string city);
+	Hotel(std::string id, std::string name, std::string city, std::deque<Room> rooms_);
 	const std::string& getId() const;
 	const std::string& getName() const;
 	const std::string& getCity() const;

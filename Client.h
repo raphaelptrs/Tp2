@@ -11,5 +11,7 @@ public:
 	const std::string& getId() const;
 	const std::string& getFirstName() const;
 	const std::string& getLastName() const;
+
+	friend std::ostream& operator<<(std::ostream& os, const Client& c);
 };
 

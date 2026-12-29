@@ -3,7 +3,7 @@
 #include<iostream>
 #include <deque>
 
-Hotel::Hotel(std::string id, std::string name, std::string city) : Id_(id), Name_(name), city_(city) {}
+Hotel::Hotel(std::string id, std::string name, std::string city, std::deque<Room> rooms) : Id_(id), Name_(name), city_(city),rooms_(rooms) {}
 
 const std::string& Hotel::getId() const {
 	return this->Id_;
@@ -32,8 +32,12 @@ void Hotel::removeRoom(const Room& room) {
 std::ostream& operator<<(std::ostream& os, const Hotel& h) {
 	os << "Hotel ID: " << h.getId() << "; Hotel Name: " << h.getName() << "; City: " << h.getCity() << std::endl;
 	os << "\nRooms :";
-	for (const auto& room : h.getRooms()) {
-		os << "\n - " << room;
+	for (const std::string type : { "single", "double", "suite" }) {
+		os << "\n  " << type << " :";
+		for (const auto& room : h.getRooms()) {
+			if (room.getType() == type)
+				os << "\n       - " << room ;
+		}
 	}
 	return os;
 }

@@ -1,5 +1,5 @@
 CXXFLAGS = /nologo /EHsc /std:c++17 /W3 /Zi
-OBJ = main.obj Date.obj Client.obj Room.obj Hotel.obj
+OBJ = application.obj Date.obj Client.obj Room.obj Hotel.obj Reservation.obj
 
 Tp2.exe: $(OBJ)
 	cl $(CXXFLAGS) /Fe:Tp2.exe $(OBJ)
